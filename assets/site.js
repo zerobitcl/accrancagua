@@ -208,18 +208,29 @@
   function bindLeadForms() {
     var forms = document.querySelectorAll("form[data-lead-form], form#contacto, form#cotizacion, form.contact-form, form.cotizacion-form");
     for (var i = 0; i < forms.length; i++) {
-      forms[i].addEventListener("submit", function () {
+      forms[i].addEventListener("submit", function (event) {
+        var form = this;
+        var opensWhatsApp = form.hasAttribute("data-wa-form");
+        if (opensWhatsApp) event.preventDefault();
+        var formId = form.id || form.getAttribute("name") || "contact_form";
+        var method = opensWhatsApp ? "whatsapp_form" : "form";
         trackEvent("generate_lead", {
-          method: "form",
-          form_id: this.id || this.getAttribute("name") || "contact_form",
+          method: method,
+          form_id: formId,
           page_location: pageLocation(),
-          lead_source: pageSource()
+          lead_source: form.getAttribute("data-wa-source") || pageSource()
         });
         trackEvent("form_submit", {
-          method: "form",
-          form_id: this.id || this.getAttribute("name") || "contact_form",
+          method: method,
+          form_id: formId,
           page_location: pageLocation()
         });
+        if (!opensWhatsApp) return;
+        var data = new FormData(form);
+        var servicio = String(data.get("servicio") || "servicio");
+        var comuna = String(data.get("comuna") || "");
+        var msg = "Hola Celius Climatización, quiero cotizar " + servicio + " de aire acondicionado. Mi comuna es: " + comuna + ".";
+        window.open(whatsappUrl(msg, form.getAttribute("data-wa-source") || pageSource()), "_blank", "noopener,noreferrer");
       });
     }
   }

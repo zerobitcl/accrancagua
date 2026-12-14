@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0B3D4A">
-  <title>Celius Climatización | Servicios de Aire Acondicionado en Rancagua y Región</title>
-  <meta name="description" content="Cotiza instalación, mantención y reparación de aire acondicionado en Rancagua, Machalí, Graneros y Olivar. Contacto directo por WhatsApp.">
+  <title>Aire acondicionado en Rancagua | Celius Climatización</title>
+  <meta name="description" content="Cotiza aire acondicionado en Rancagua por WhatsApp: instalación, mantención y reparación en Machalí, Graneros y Olivar.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="geo.region" content="CL-LI">
   <meta name="geo.placename" content="Rancagua">
@@ -17,21 +17,21 @@
   <link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192">
   <link rel="apple-touch-icon" href="/icon-192.png">
   <link rel="preload" as="image" href="/images/hero-tecnico-living.webp" type="image/webp" fetchpriority="high">
-  <link rel="stylesheet" href="/assets/site.css?v=20261123c">
+  <link rel="stylesheet" href="/assets/site.css?v=20261214">
   <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://www.celius.cl/llms.txt">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CL">
   <meta property="og:site_name" content="Celius Climatización">
-  <meta property="og:title" content="Celius Climatización | Servicios de Aire Acondicionado en Rancagua y Región">
-  <meta property="og:description" content="Instalación, mantención y reparación de aire acondicionado en Rancagua y comunas cercanas. Cotiza por WhatsApp.">
+  <meta property="og:title" content="Aire acondicionado en Rancagua | Celius Climatización">
+  <meta property="og:description" content="Cotiza aire acondicionado en Rancagua por WhatsApp: instalación, mantención y reparación en Machalí, Graneros y Olivar.">
   <meta property="og:url" content="https://www.celius.cl/">
   <meta property="og:image" content="https://www.celius.cl/og-image.jpg?v=20261123">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Celius Climatización, aire acondicionado en Rancagua y la Región de O'Higgins">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Celius Climatización | Servicios de Aire Acondicionado en Rancagua y Región">
-  <meta name="twitter:description" content="Cotiza instalación, mantención o reparación en Rancagua y alrededores.">
+  <meta name="twitter:title" content="Aire acondicionado en Rancagua | Celius Climatización">
+  <meta name="twitter:description" content="Cotiza aire acondicionado en Rancagua por WhatsApp: instalación, mantención y reparación en Machalí, Graneros y Olivar.">
   <meta name="twitter:image" content="https://www.celius.cl/og-image.jpg?v=20261123">
   <!-- GA4 (G-91S6S167R1) se carga desde /assets/site.js — un solo lugar. -->
   <script type="application/ld+json">
@@ -51,15 +51,17 @@
         "@type": "WebPage",
         "@id": "https://www.celius.cl/#webpage",
         "url": "https://www.celius.cl/",
-        "name": "Celius Climatización | Servicios de Aire Acondicionado en Rancagua y Región",
-        "description": "Técnicos de aire acondicionado en Rancagua, Machalí, Graneros y Olivar: instalación, mantención y reparación con cotización directa.",
+        "name": "Aire acondicionado en Rancagua | Celius Climatización",
+        "description": "Cotiza aire acondicionado en Rancagua por WhatsApp: instalación, mantención y reparación en Machalí, Graneros y Olivar.",
         "isPartOf": {"@id": "https://www.celius.cl/#website"},
         "about": {"@id": "https://www.celius.cl/#business"},
+        "mainEntity": {"@id": "https://www.celius.cl/#servicio-aire-acondicionado"},
+        "hasPart": {"@id": "https://www.celius.cl/#faq"},
         "inLanguage": "es-CL",
         "primaryImageOfPage": {"@type": "ImageObject", "url": "https://www.celius.cl/images/hero-tecnico-living.jpg", "width": 1024, "height": 571}
       },
       {
-        "@type": ["HVACBusiness", "LocalBusiness"],
+        "@type": ["HVACBusiness", "LocalBusiness", "Organization"],
         "@id": "https://www.celius.cl/#business",
         "name": "Celius Climatización",
         "alternateName": ["Celius", "Celius Aire Acondicionado"],
@@ -106,39 +108,82 @@
           "opens": "09:00",
           "closes": "19:00"
         },
+        "makesOffer": {
+          "@type": "Offer",
+          "itemOffered": {"@id": "https://www.celius.cl/#servicio-aire-acondicionado"}
+        },
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "Servicios de aire acondicionado",
           "itemListElement": [
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Instalación de aire acondicionado", "url": "https://www.celius.cl/instalacion-aire-acondicionado/"}},
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mantención de aire acondicionado", "url": "https://www.celius.cl/mantencion-aire-acondicionado/"}},
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Reparación de aire acondicionado", "url": "https://www.celius.cl/reparacion-aire-acondicionado/"}},
-            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Calculadora de BTU", "url": "https://www.celius.cl/calculadora-btu/"}}
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://www.celius.cl/instalacion-aire-acondicionado/#service", "name": "Instalación de aire acondicionado", "url": "https://www.celius.cl/instalacion-aire-acondicionado/", "provider": {"@id": "https://www.celius.cl/#business"}, "areaServed": {"@type": "AdministrativeArea", "name": "Región del Libertador General Bernardo O'Higgins", "sameAs": "https://www.wikidata.org/wiki/Q2133"}}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://www.celius.cl/mantencion-aire-acondicionado/#service", "name": "Mantención de aire acondicionado", "url": "https://www.celius.cl/mantencion-aire-acondicionado/", "provider": {"@id": "https://www.celius.cl/#business"}, "areaServed": {"@type": "AdministrativeArea", "name": "Región del Libertador General Bernardo O'Higgins", "sameAs": "https://www.wikidata.org/wiki/Q2133"}}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "@id": "https://www.celius.cl/reparacion-aire-acondicionado/#service", "name": "Reparación de aire acondicionado", "url": "https://www.celius.cl/reparacion-aire-acondicionado/", "provider": {"@id": "https://www.celius.cl/#business"}, "areaServed": {"@type": "AdministrativeArea", "name": "Región del Libertador General Bernardo O'Higgins", "sameAs": "https://www.wikidata.org/wiki/Q2133"}}},
+            {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Calculadora de BTU", "url": "https://www.celius.cl/calculadora-btu/", "provider": {"@id": "https://www.celius.cl/#business"}}}
           ]
         }
       },
       {
+        "@type": "Service",
+        "@id": "https://www.celius.cl/#servicio-aire-acondicionado",
+        "name": "Aire acondicionado",
+        "serviceType": "Instalación, mantención y reparación de aire acondicionado",
+        "url": "https://www.celius.cl/",
+        "provider": {"@id": "https://www.celius.cl/#business"},
+        "areaServed": [
+          {"@type": "City", "name": "Rancagua", "sameAs": "https://www.wikidata.org/wiki/Q4582"},
+          {"@type": "City", "name": "Machalí", "sameAs": "https://www.wikidata.org/wiki/Q16915"},
+          {"@type": "City", "name": "Graneros", "sameAs": "https://www.wikidata.org/wiki/Q13068"},
+          {"@type": "City", "name": "Olivar", "sameAs": "https://www.wikidata.org/wiki/Q51053"},
+          {"@type": "AdministrativeArea", "name": "Región del Libertador General Bernardo O'Higgins", "sameAs": "https://www.wikidata.org/wiki/Q2133"}
+        ],
+        "description": "Instalación, mantención y reparación de aire acondicionado split Inverter frío/calor en Rancagua, Machalí, Graneros y Olivar.",
+        "subjectOf": [
+          {"@id": "https://www.celius.cl/#faq"},
+          {"@id": "https://www.celius.cl/#faq-tipo-aire-casa"}
+        ]
+      },
+      {
         "@type": "FAQPage",
+        "@id": "https://www.celius.cl/#faq",
+        "url": "https://www.celius.cl/#preguntas",
+        "isPartOf": {"@id": "https://www.celius.cl/#webpage"},
+        "about": {"@id": "https://www.celius.cl/#servicio-aire-acondicionado"},
+        "inLanguage": "es-CL",
         "mainEntity": [
           {
             "@type": "Question",
+            "@id": "https://www.celius.cl/#faq-tipo-aire-casa",
+            "name": "¿Qué tipo de aire acondicionado es mejor para una casa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "@id": "https://www.celius.cl/#faq-tipo-aire-casa-respuesta",
+              "text": "Para una casa en Rancagua y el valle, el split Inverter frío y calor suele ser la mejor opción: una unidad por recinto, menor consumo que un equipo on/off y calefacción en invierno. Un dormitorio suele pedir 9.000 o 12.000 BTU; un living con sol, 18.000 o 24.000 BTU. La visita confirma muro, drenaje y punto eléctrico antes de instalar."
+            }
+          },
+          {
+            "@type": "Question",
+            "@id": "https://www.celius.cl/#faq-comunas",
             "name": "¿En qué comunas hay servicio de aire acondicionado?",
-            "acceptedAnswer": {"@type": "Answer", "text": "La cobertura principal incluye Rancagua, Machalí, Graneros y Olivar, sujeta a disponibilidad del técnico."}
+            "acceptedAnswer": {"@type": "Answer", "@id": "https://www.celius.cl/#faq-comunas-respuesta", "text": "La cobertura principal incluye Rancagua, Machalí, Graneros y Olivar, sujeta a disponibilidad del técnico."}
           },
           {
             "@type": "Question",
+            "@id": "https://www.celius.cl/#faq-cotizacion",
             "name": "¿Cómo puedo pedir una cotización?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Puedes escribir por WhatsApp indicando tu comuna, el servicio que necesitas y, si corresponde, una foto del equipo."}
+            "acceptedAnswer": {"@type": "Answer", "@id": "https://www.celius.cl/#faq-cotizacion-respuesta", "text": "Puedes escribir por WhatsApp indicando tu comuna, el servicio que necesitas y, si corresponde, una foto del equipo."}
           },
           {
             "@type": "Question",
+            "@id": "https://www.celius.cl/#faq-servicios",
             "name": "¿Qué servicios de climatización se pueden cotizar?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Puedes solicitar instalación de equipos, mantención preventiva, diagnóstico, reparación y revisión de una posible recarga de refrigerante."}
+            "acceptedAnswer": {"@type": "Answer", "@id": "https://www.celius.cl/#faq-servicios-respuesta", "text": "Puedes solicitar instalación de equipos, mantención preventiva, diagnóstico, reparación y revisión de una posible recarga de refrigerante."}
           },
           {
             "@type": "Question",
+            "@id": "https://www.celius.cl/#faq-btu",
             "name": "¿Cómo sé si necesito 9.000, 12.000, 18.000 o 24.000 BTU?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Depende de los metros, la altura, el uso y el sol. Un dormitorio sombrío suele quedar en 9.000 o 12.000 BTU y un living con poniente en 18.000 o 24.000 BTU. La calculadora de Celius orienta el rango, y la visita confirma muro, drenaje y punto eléctrico. Para calefacción de invierno se usa un equipo Inverter frío/calor."}
+            "acceptedAnswer": {"@type": "Answer", "@id": "https://www.celius.cl/#faq-btu-respuesta", "text": "Depende de los metros, la altura, el uso y el sol. Un dormitorio sombrío suele quedar en 9.000 o 12.000 BTU y un living con poniente en 18.000 o 24.000 BTU. La calculadora de Celius orienta el rango, y la visita confirma muro, drenaje y punto eléctrico. Para calefacción de invierno se usa un equipo Inverter frío/calor."}
           }
         ]
       }
@@ -161,7 +206,7 @@
         </ul>
       </nav>
       <a class="header-phone" href="tel:+56926225041">+56 9 2622 5041</a>
-      <a class="btn btn-primary header-cta" href="https://wa.me/56926225041" data-wa data-wa-source="inicio-header" data-wa-msg="Hola Celius Climatización, necesito cotizar un servicio de aire acondicionado. Mi comuna es:">Cotizar por WhatsApp</a>
+      <a class="btn btn-primary header-cta" href="https://wa.me/56926225041" data-wa data-wa-source="inicio-header" data-wa-msg="Hola Celius Climatización, necesito cotizar un servicio de aire acondicionado. Mi comuna es:"><span class="header-cta-short">WhatsApp</span><span class="header-cta-full">Cotizar por WhatsApp</span></a>
     </div>
   </header>
 
@@ -173,7 +218,7 @@
       <div class="wrap hero-content">
         <span class="brand-kicker">Rancagua · Región de O'Higgins</span>
         <h1 id="hero-title">Servicios de aire acondicionado en Rancagua y Región</h1>
-        <p class="hero-lead">Somos técnicos de climatización en Rancagua, Machalí, Graneros y Olivar. Instalación, mantención y reparación de equipos split Inverter frío/calor, con cotización directa por WhatsApp o teléfono. Si aún no sabes la capacidad, usa la <a class="text-link" href="/calculadora-btu/">calculadora de BTU</a>. Si buscas <a class="text-link" href="/aire-acondicionado-rancagua/">aire acondicionado en Rancagua</a>, revisa la guía local.</p>
+        <p class="hero-lead">Aire acondicionado en Rancagua, Machalí, Graneros y Olivar: instalación, mantención y reparación de equipos split Inverter frío/calor, con cotización directa por WhatsApp o teléfono. Si aún no sabes la capacidad, usa la <a class="text-link" href="/calculadora-btu/">calculadora de BTU</a>. La guía de <a class="text-link" href="/aire-acondicionado-rancagua/">aire acondicionado en Rancagua</a> detalla la cobertura local.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://wa.me/56926225041" data-wa data-wa-source="inicio-hero" data-wa-msg="Hola Celius Climatización, necesito ayuda con un aire acondicionado. Mi comuna es:">Hablar con un técnico</a>
           <a class="btn btn-light" href="#servicios">Elegir servicio</a>
@@ -181,6 +226,14 @@
         <div class="proof-line" aria-label="Características del servicio">
           <span>Atención local</span><span>Cotización directa</span><span>Hogares y comercios</span>
         </div>
+      </div>
+    </section>
+
+    <section class="deep section-compact" id="tipo-aire-casa" aria-labelledby="faq-tipo-aire-casa">
+      <div class="wrap answer-block">
+        <span class="eyebrow">Para una casa</span>
+        <h2 id="faq-tipo-aire-casa">¿Qué tipo de aire acondicionado es mejor para una casa?</h2>
+        <p class="answer-lead" id="faq-tipo-aire-casa-respuesta">Para una casa en Rancagua y el valle, el split Inverter frío y calor suele ser la mejor opción: una unidad por recinto, menor consumo que un equipo on/off y calefacción en invierno. Un dormitorio suele pedir 9.000 o 12.000 BTU; un living con sol, 18.000 o 24.000 BTU. La visita confirma muro, drenaje y punto eléctrico antes de instalar.</p>
       </div>
     </section>
 
@@ -328,6 +381,7 @@
           <h2>Preguntas frecuentes</h2>
         </div>
         <div class="faq">
+          <details class="reveal" id="faq-tipo-aire-casa-detalle"><summary>¿Qué tipo de aire acondicionado es mejor para una casa?</summary><p>Para una casa en Rancagua y el valle, el split Inverter frío y calor suele ser la mejor opción: una unidad por recinto, menor consumo que un equipo on/off y calefacción en invierno. Un dormitorio suele pedir 9.000 o 12.000 BTU; un living con sol, 18.000 o 24.000 BTU. La visita confirma muro, drenaje y punto eléctrico antes de instalar.</p></details>
           <details class="reveal"><summary>¿En qué comunas hay servicio?</summary><p>La cobertura principal incluye Rancagua, Machalí, Graneros y Olivar, siempre sujeta a disponibilidad.</p></details>
           <details class="reveal"><summary>¿Cómo puedo pedir una cotización?</summary><p>Escribe por WhatsApp indicando comuna, tipo de servicio y una foto del equipo o del lugar de instalación si la tienes.</p></details>
           <details class="reveal"><summary>¿Qué servicios puedo solicitar?</summary><p>Instalación, mantención preventiva, diagnóstico, reparación y revisión técnica antes de una posible recarga de refrigerante.</p></details>
@@ -341,7 +395,28 @@
         <span class="eyebrow">Contacto directo</span>
         <h2>Cuéntanos qué necesita tu aire acondicionado</h2>
         <p>Incluye tu comuna y el tipo de servicio. El mensaje identificará que tu consulta llegó desde la portada de Celius.</p>
-        <a class="btn btn-primary" href="https://wa.me/56926225041" data-wa data-wa-source="inicio-cta-final" data-wa-msg="Hola Celius Climatización, quiero cotizar un servicio. Mi comuna es:">Cotizar por WhatsApp</a>
+        <form class="lead-form" id="cotizacion" data-lead-form data-wa-form data-wa-source="inicio-formulario" action="https://wa.me/56926225041" method="get">
+          <label class="btu-field">
+            <span>Comuna</span>
+            <select name="comuna" required autocomplete="address-level2">
+              <option value="">Elige tu comuna</option>
+              <option>Rancagua</option>
+              <option>Machalí</option>
+              <option>Graneros</option>
+              <option>Olivar</option>
+            </select>
+          </label>
+          <label class="btu-field">
+            <span>Servicio</span>
+            <select name="servicio" required>
+              <option value="instalación">Instalación</option>
+              <option value="mantención">Mantención</option>
+              <option value="reparación">Reparación</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" type="submit">Enviar y abrir WhatsApp</button>
+        </form>
+        <a class="btn btn-outline" href="https://wa.me/56926225041" data-wa data-wa-source="inicio-cta-final" data-wa-msg="Hola Celius Climatización, quiero cotizar un servicio. Mi comuna es:">Escribir directo por WhatsApp</a>
       </div>
     </section>
   </main>
@@ -377,6 +452,6 @@
     <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     <span class="wa-label">Cotizar por WhatsApp</span>
   </a>
-  <script src="/assets/site.js?v=20261123" defer></script>
+  <script src="/assets/site.js?v=20261214" defer></script>
 </body>
 </html>
