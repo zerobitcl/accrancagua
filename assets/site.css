@@ -299,6 +299,14 @@ section { padding: 4.5rem 0; }
   background: var(--white); border: 1px solid var(--line); border-left: 3px solid var(--frost);
 }
 .gmb-proof p { max-width: 62ch; color: var(--ink-soft); }
+.rating-pill {
+  display: inline-flex; align-items: center; gap: .4rem;
+  color: var(--white); text-decoration: none; font-weight: 700;
+  border-bottom: 1px solid rgba(117,234,223,.55);
+}
+.rating-pill:hover { color: var(--frost-bright); border-bottom-color: var(--frost-bright); }
+.rating-stars { color: #FBBF24; letter-spacing: .04em; }
+.gmb-proof .rating-score { color: var(--brand); font-weight: 800; }
 
 .btu-layout { display: grid; gap: 1rem; align-items: start; }
 .btu-form, .btu-result { padding: 1.35rem; border: 1px solid var(--line); background: var(--white); }
