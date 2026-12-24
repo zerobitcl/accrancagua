@@ -13,7 +13,7 @@
   <link rel="icon" type="image/png" href="/favicon-32.png?v=20261123" sizes="32x32">
   <link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192">
   <link rel="apple-touch-icon" href="/icon-192.png">
-  <link rel="stylesheet" href="/assets/site.css?v=20261214">
+  <link rel="stylesheet" href="/assets/site.css?v=20261224">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CL">
   <meta property="og:site_name" content="Celius Climatización">
@@ -50,8 +50,23 @@
           {"@type": "City", "name": "Graneros", "sameAs": "https://www.wikidata.org/wiki/Q13068"},
           {"@type": "City", "name": "Olivar", "sameAs": "https://www.wikidata.org/wiki/Q51053"}
         ],
-        "sameAs": ["https://www.google.com/search?kgmid=/g/11_0j950ym", "https://share.google/n70Rb0o22h0WcMHFc"],
-        "hasMap": "https://www.google.com/search?kgmid=/g/11_0j950ym&hl=es-CL"
+        "sameAs": [
+          "https://www.google.com/maps/place/Celius+%7C+Aire+Acondicionado/@-34.1522062,-70.7745318,12.25z/data=!4m6!3m5!1s0x6eaa77b4b291ae3b:0x31f218368e281518!8m2!3d-34.128863!4d-70.7332246!16s%2Fg%2F11_0j950ym",
+          "https://www.google.com/search?kgmid=/g/11_0j950ym",
+          "https://share.google/n70Rb0o22h0WcMHFc"
+        ],
+        "hasMap": "https://www.google.com/maps/place/Celius+%7C+Aire+Acondicionado/@-34.1522062,-70.7745318,12.25z/data=!4m6!3m5!1s0x6eaa77b4b291ae3b:0x31f218368e281518!8m2!3d-34.128863!4d-70.7332246!16s%2Fg%2F11_0j950ym"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.celius.cl/calculadora-btu/#webpage",
+        "url": "https://www.celius.cl/calculadora-btu/",
+        "name": "Calculadora de BTU para Aire Acondicionado | Celius Rancagua",
+        "description": "Calcula cuántos BTU necesita tu dormitorio, living u oficina en Rancagua, Machalí, Graneros u Olivar. Recomendación de 9.000 a 24.000 BTU y cotización por WhatsApp.",
+        "isPartOf": {"@id": "https://www.celius.cl/#website"},
+        "about": {"@id": "https://www.celius.cl/#business"},
+        "mainEntity": {"@id": "https://www.celius.cl/calculadora-btu/#app"},
+        "inLanguage": "es-CL"
       },
       {
         "@type": "WebApplication",
@@ -63,6 +78,7 @@
         "isAccessibleForFree": true,
         "url": "https://www.celius.cl/calculadora-btu/",
         "inLanguage": "es-CL",
+        "isPartOf": {"@id": "https://www.celius.cl/#website"},
         "provider": {"@id": "https://www.celius.cl/#business"},
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CLP"},
         "description": "Estima la capacidad comercial de un aire acondicionado split para dormitorio, living u oficina en Rancagua y comunas cercanas."
@@ -76,11 +92,12 @@
       },
       {
         "@type": "FAQPage",
+        "isPartOf": {"@id": "https://www.celius.cl/calculadora-btu/#webpage"},
         "mainEntity": [
-          {"@type": "Question", "name": "¿Cuántos BTU se necesitan por metro cuadrado en Rancagua?", "acceptedAnswer": {"@type": "Answer", "text": "En el valle de Cachapoal una referencia útil es 560 BTU por m² en un dormitorio, 680 en un living y cerca de 780 en una oficina o local. El sol de poniente y un cielo alto suben esa cifra. No alcanza con multiplicar solo la superficie."}},
-          {"@type": "Question", "name": "¿Conviene un equipo de 9.000 o de 12.000 BTU?", "acceptedAnswer": {"@type": "Answer", "text": "9.000 BTU suele bastar en un dormitorio chico y sombrío. 12.000 BTU da margen cuando la pieza es más amplia, duerme más de una persona o recibe sol."}},
-          {"@type": "Question", "name": "¿18.000 o 24.000 BTU para un living?", "acceptedAnswer": {"@type": "Answer", "text": "Un living familiar de tamaño medio suele quedar en 18.000 BTU. Si es un living-comedor grande, un local o un segundo piso bajo techumbre con sol de poniente, la referencia sube a 24.000 BTU o a más de un equipo."}},
-          {"@type": "Question", "name": "¿Un aire acondicionado Inverter calefacciona en invierno?", "acceptedAnswer": {"@type": "Answer", "text": "Un equipo frío/calor Inverter funciona como bomba de calor y sirve para el invierno de Rancagua y alrededores. La capacidad en BTU también debe alcanzar para calefaccionar, no solo para el verano."}},
+          {"@type": "Question", "name": "¿Para cuántos metros cuadrados alcanza un aire de 9.000 BTU?", "acceptedAnswer": {"@type": "Answer", "text": "Un aire acondicionado de 9.000 BTU suele cubrir entre 15 y 18 m² en condiciones normales (cielo cercano a 2,4–2,5 m). En Rancagua y el valle de Cachapoal, si hay sol fuerte de poniente o dos personas en la pieza, conviene quedarse cerca de 14–15 m² o pasar a 12.000 BTU."}},
+          {"@type": "Question", "name": "¿Cuántos BTU se necesitan para una pieza de 4x4 (16 m²)?", "acceptedAnswer": {"@type": "Answer", "text": "Una pieza de 4x4 metros tiene 16 m². Con buena aislación y poca radiación solar puede funcionar con 9.000 BTU; si recibe sol de tarde o duermen dos personas, en el verano de Rancagua conviene instalar 12.000 BTU."}},
+          {"@type": "Question", "name": "¿Cuántos BTU necesito para 50 m²?", "acceptedAnswer": {"@type": "Answer", "text": "Para 50 m² en una casa u oficina de Rancagua la carga térmica suele superar los 24.000 BTU. En esos casos se recomienda evaluar un equipo de 24.000 BTU solo si el recinto es abierto y sombreado, o repartir la carga en dos splits (por ejemplo, dos de 18.000 BTU o un multisplit)."}},
+          {"@type": "Question", "name": "¿Qué diferencia hay entre un aire de 9.000 BTU y 12.000 BTU?", "acceptedAnswer": {"@type": "Answer", "text": "Un equipo de 12.000 BTU entrega cerca de un 33% más de capacidad de enfriamiento y calefacción que uno de 9.000 BTU. Es la opción más segura cuando el dormitorio supera los 14–15 m², recibe sol de poniente o se usa todo el año."}},
           {"@type": "Question", "name": "¿La calculadora reemplaza la visita técnica?", "acceptedAnswer": {"@type": "Answer", "text": "No. Es una orientación para elegir el rango comercial antes de cotizar. En la visita se confirman muro, drenaje, recorrido de cañerías y el punto eléctrico."}}
         ]
       }
@@ -176,6 +193,11 @@
 
     <section class="deep" id="como-se-calcula">
       <div class="wrap">
+        <div class="answer-block reveal" style="margin-bottom:2rem">
+          <span class="eyebrow">Respuesta rápida</span>
+          <h2>¿Para cuántos metros cuadrados alcanza un aire de 9.000 BTU?</h2>
+          <p class="answer-lead">Un aire acondicionado de <strong>9.000 BTU cubre entre 15 y 18 m²</strong> en condiciones normales (cielo de unos 2,4–2,5 m y buena aislación). En Rancagua y el valle de Cachapoal, si la pieza recibe sol de poniente o duermen dos personas, conviene quedarse cerca de <strong>14–15 m²</strong> o saltar a <strong>12.000 BTU</strong>.</p>
+        </div>
         <div class="section-head reveal">
           <span class="eyebrow">Para no quedar corto ni sobrado</span>
           <h2>Qué capacidad se instala en Rancagua</h2>
@@ -184,13 +206,13 @@
         <div class="btu-table-wrap reveal">
           <table class="btu-table">
             <thead>
-              <tr><th>Capacidad</th><th>Dónde suele servir</th><th>Ojo con</th></tr>
+              <tr><th>Capacidad</th><th>Superficie orientativa</th><th>Ojo con</th></tr>
             </thead>
             <tbody>
-              <tr><td>9.000 BTU</td><td>Dormitorio chico, hasta unos 14 m² y sin sol directo.</td><td>Se queda corto si duermen dos personas o la pieza mira al poniente.</td></tr>
-              <tr><td>12.000 BTU</td><td>Dormitorio amplio u oficina pequeña.</td><td>Es el margen más pedido cuando 9.000 BTU queda justo.</td></tr>
-              <tr><td>18.000 BTU</td><td>Living o estar familiar de tamaño medio.</td><td>Revisa cielo alto y ventanales antes de bajar a 12.000.</td></tr>
-              <tr><td>24.000 BTU</td><td>Living-comedor grande, local o segundo piso bajo techumbre.</td><td>Si el resultado se pasa de este rango, conviene más de un equipo.</td></tr>
+              <tr><td>9.000 BTU</td><td>15 a 18 m² en condiciones normales (~14 m² con sol).</td><td>Se queda corto si duermen dos personas o la pieza mira al poniente.</td></tr>
+              <tr><td>12.000 BTU</td><td>18 a 24 m² (dormitorio amplio u oficina chica).</td><td>Es el margen más pedido cuando 9.000 BTU queda justo.</td></tr>
+              <tr><td>18.000 BTU</td><td>25 a 35 m² (living o estar familiar medio).</td><td>Revisa cielo alto y ventanales antes de bajar a 12.000.</td></tr>
+              <tr><td>24.000 BTU</td><td>35 a 45 m² (living-comedor grande o local).</td><td>Desde 50 m² conviene evaluar dos equipos o un multisplit.</td></tr>
             </tbody>
           </table>
         </div>
@@ -202,11 +224,15 @@
       <div class="wrap">
         <div class="section-head reveal"><span class="eyebrow">Antes de comprar</span><h2>Preguntas frecuentes</h2></div>
         <div class="faq">
-          <details class="reveal"><summary>¿Cuántos BTU por metro cuadrado en Rancagua?</summary><p>Una referencia de partida es 560 BTU/m² en dormitorio, 680 en living y cerca de 780 en oficina o local. El sol de poniente y un cielo alto suben el resultado. No alcanza con mirar solo los metros.</p></details>
-          <details class="reveal"><summary>¿9.000 o 12.000 BTU para un dormitorio?</summary><p>9.000 BTU alcanza en una pieza chica y sombría. Si es amplia, duermen más de una persona o entra sol, 12.000 BTU suele ser el equipo correcto.</p></details>
-          <details class="reveal"><summary>¿18.000 o 24.000 BTU para un living?</summary><p>Un living familiar medio suele quedar en 18.000 BTU. Un living-comedor grande, un local o un segundo piso bajo techumbre se va a 24.000 BTU, o a dos equipos si la carga es mayor.</p></details>
-          <details class="reveal"><summary>¿Sirve para calefacción en invierno?</summary><p>Sí, si el equipo es Inverter frío/calor. En Rancagua y alrededores esa bomba de calor cubre el invierno, siempre que la capacidad no se haya elegido solo pensando en el verano.</p></details>
+          <details class="reveal"><summary>¿Para cuántos metros cuadrados alcanza un aire de 9.000 BTU?</summary><p>Un aire acondicionado de 9.000 BTU suele cubrir entre 15 y 18 m² en condiciones normales (cielo cercano a 2,4–2,5 m). En Rancagua y el valle de Cachapoal, si hay sol fuerte de poniente o dos personas en la pieza, conviene quedarse cerca de 14–15 m² o pasar a 12.000 BTU.</p></details>
+          <details class="reveal"><summary>¿Cuántos BTU se necesitan para una pieza de 4x4 (16 m²)?</summary><p>Una pieza de 4x4 metros tiene 16 m². Con buena aislación y poca radiación solar puede funcionar con 9.000 BTU; si recibe sol de tarde o duermen dos personas, en el verano de Rancagua conviene instalar 12.000 BTU.</p></details>
+          <details class="reveal"><summary>¿Cuántos BTU necesito para 50 m²?</summary><p>Para 50 m² en una casa u oficina de Rancagua la carga térmica suele superar los 24.000 BTU. En esos casos se recomienda evaluar un equipo de 24.000 BTU solo si el recinto es abierto y sombreado, o repartir la carga en dos splits (por ejemplo, dos de 18.000 BTU o un multisplit).</p></details>
+          <details class="reveal"><summary>¿Qué diferencia hay entre un aire de 9.000 BTU y 12.000 BTU?</summary><p>Un equipo de 12.000 BTU entrega cerca de un 33% más de capacidad de enfriamiento y calefacción que uno de 9.000 BTU. Es la opción más segura cuando el dormitorio supera los 14–15 m², recibe sol de poniente o se usa todo el año.</p></details>
           <details class="reveal"><summary>¿Esto reemplaza al técnico?</summary><p>No. Sirve para llegar a la cotización con un rango claro. En terreno se confirman fijaciones, drenaje, recorrido y el punto eléctrico.</p></details>
+        </div>
+        <div class="gmb-proof reveal">
+          <p><span class="rating-score">★★★★★ 5,0 en Google · 12 reseñas reales.</span> Revisa opiniones de clientes que ya instalaron con Celius en Rancagua y alrededores.</p>
+          <a class="btn btn-outline" href="https://www.google.com/maps/place/Celius+%7C+Aire+Acondicionado/@-34.1522062,-70.7745318,12.25z/data=!4m6!3m5!1s0x6eaa77b4b291ae3b:0x31f218368e281518!8m2!3d-34.128863!4d-70.7332246!16s%2Fg%2F11_0j950ym" data-gmb data-gmb-source="calculadora-opiniones" target="_blank" rel="noopener noreferrer">Ver perfil y 12 reseñas en Google</a>
         </div>
       </div>
     </section>
@@ -221,6 +247,6 @@
     <div class="wrap footer-meta"><p>© <span id="year"></span> Celius Climatización · Región de O'Higgins.</p><p class="footer-contact"><a href="tel:+56926225041">+56 9 2622 5041</a></p></div>
   </footer>
   <a class="wa-float" href="https://wa.me/56926225041" data-wa data-wa-source="calculadora-flotante" data-wa-msg="Hola Celius Climatización, usé la calculadora BTU y quiero cotizar. Mi comuna es:" aria-label="Cotizar por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span class="wa-label">Cotizar por WhatsApp</span></a>
-  <script src="/assets/site.js?v=20261123" defer></script>
+  <script src="/assets/site.js?v=20261224" defer></script>
 </body>
 </html>
